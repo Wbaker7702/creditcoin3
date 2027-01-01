@@ -36,16 +36,16 @@
         "@subql/testing": "2.3.0",
         "@subql/types": "3.15.0",
         "@typechain/ethers-v5": "^11.1.2",
-        "@typescript-eslint/eslint-plugin": "8.72.1",
-        "@typescript-eslint/parser": "8.72.1",
+        "@typescript-eslint/eslint-plugin": "8.79.0",
+        "@typescript-eslint/parser": "8.79.0",
         "dotenv": "18.0.7",
-        "eslint": "^8.57.0",
-        "eslint-config-prettier": "^10.1.8",
-        "prettier": "^3.9.4",
+        "eslint": "^10.17.0",
+        "eslint-config-prettier": "^10.2.0",
+        "prettier": "^3.10.3",
         "source-map-support": "^0.5.21",
         "ts-node": "^10.9.1",
         "tsconfig-paths": "^4.2.0",
-        "typescript": "5.9.2"
+        "typescript": "7.1.2"
     },
     "resolutions": {
         "ipfs-unixfs": "6.0.6"
